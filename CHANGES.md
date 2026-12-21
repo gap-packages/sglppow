@@ -1,5 +1,13 @@
 This file describes changes in the `SglPPow` package.
 
+## 2.8 (2026-12-21)
+
+  - Require GAP >= 4.13
+  - Make the groups of order p^7 available as soon as `LieRing` and
+    `LiePRing` are loaded, also if they are loaded after `SglPPow`
+  - Compress the data files of the release archive more strongly, reducing
+    them from 0.52 MB to 0.45 MB
+
 ## 2.7 (2026-09-17)
 
   - Store the groups of order 3^8 more efficiently; 4.5 MB of data files
